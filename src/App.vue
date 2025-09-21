@@ -16,7 +16,7 @@
 
 <script setup lang="ts">
 import ExchangeCard from './components/ExchangeCard.vue'
-import SectionText from './components/Sectiontext.vue'
+import SectionText from './components/SectionText.vue'
 import { onMounted } from 'vue'
 import { listenToRates } from './firebase'
 import { useRateStore } from './stores/rates'
